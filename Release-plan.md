@@ -25,9 +25,20 @@ We skipped this to get unified versioning for KaMU and AdminKaMU
 | Restart/shutdown measuring units | - |
 | Graphical interface | - |
 
+### Release Plan for 0.5
+
+| Feature | Status |
+|:----|:----|
+| Web app | - |
+| KaMU monitoring using AdminKaMU | - |
+
+### Release Plan for 0.6
+
+| Feature | Status |
+|:----|:----|
+| Update measuring units | - |
+
+
 ### Other features, tbd
 
-* Update measuring units
-* Access admin software from internet(?)
 * Desktop version(?)
-* KaMU monitoring using AdminKaMU
