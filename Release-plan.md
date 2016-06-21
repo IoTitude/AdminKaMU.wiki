@@ -22,13 +22,12 @@ We skipped this to get unified versioning for KaMU and AdminKaMU
 
 | Feature | Status |
 |:----|:----|
-| - | - |
+| Restart/shutdown measuring units | - |
+| Graphical interface | - |
 
 ### Other features, tbd
 
-* Restart/shutdown measuring units
 * Update measuring units
-* Graphical interface
 * Access admin software from internet(?)
 * Desktop version(?)
 * KaMU monitoring using AdminKaMU
