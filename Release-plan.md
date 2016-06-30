@@ -22,8 +22,9 @@ We skipped this to get unified versioning for KaMU and AdminKaMU
 
 | Feature | Status |
 |:----|:----|
-| Restart/shutdown measuring units | - |
-| Graphical interface | - |
+| Restart/shutdown measuring units | Done |
+| Graphical interface | Done |
+| Update measuring units | Done |
 
 ### Release Plan for 0.5
 
@@ -36,7 +37,7 @@ We skipped this to get unified versioning for KaMU and AdminKaMU
 
 | Feature | Status |
 |:----|:----|
-| Update measuring units | - |
+| - | - |
 
 
 ### Other features, tbd
