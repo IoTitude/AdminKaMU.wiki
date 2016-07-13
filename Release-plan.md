@@ -31,13 +31,12 @@ We skipped this to get unified versioning for KaMU and AdminKaMU
 | Feature | Status |
 |:----|:----|
 | Web app | - |
-|  | - |
 
 ### Release Plan for 0.6
 
 | Feature | Status |
 |:----|:----|
-| KaMU monitoring using AdminKaMU | - |
+| KaMU monitoring using AdminKaMU | Rejected |
 
 
 ### Other features, tbd
